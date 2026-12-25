@@ -1,0 +1,28 @@
+name: GitHubWeb
+options:
+  bundleIdPrefix: com.wwssaaddwwss
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  GitHubWeb:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/GitHubWeb
+    info:
+      path: Sources/GitHubWeb/Info.plist
+      properties:
+        CFBundleDisplayName: GitHub Web
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wwssaaddwwss.githubweb
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
